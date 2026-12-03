@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026-12-03 · 修复转弱·昨主线撤出｜A股龙头情绪资金复盘</title>
+<meta name="description" content="2026-12-03 收盘复盘（情绪/资金/量能）：修复（转弱）、涨停87、跌停15、晋级率16.9%、炸板率23.7%；明日指令：默认空仓，常山只观察不接力，多氟多/中船特气只观察不追，不抄跌停、不回流光迅/拓维">
+<style>
+:root{
+  --bg:#0f1419;--card:#1a2332;--border:#2a3544;--text:#e7ecf3;--muted:#8b9bb4;
+  --accent:#3b82f6;--ok:#22c55e;--ok-bg:#12261c;--ok-bd:#1e4d36;
+  --watch:#f59e0b;--watch-bg:#2a2110;--watch-bd:#5c4518;
+  --danger:#ef4444;--table-head:#151c27;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  background:var(--bg);color:var(--text);line-height:1.65;font-size:15.5px;
+}
+.wrap{max-width:820px;margin:0 auto;padding:24px 16px 56px}
+a{color:var(--accent)}
+.topnav{margin-bottom:18px;font-size:.9rem}
+.topnav a{text-decoration:none}
+header h1{font-size:1.45rem;margin:0 0 6px;font-weight:700}
+header .sub{color:var(--muted);margin:0 0 14px;font-size:.92rem}
+.badge{
+  display:inline-block;padding:3px 10px;border-radius:999px;font-size:.78rem;font-weight:650;
+  background:#1e3a5f;color:#93c5fd;margin-right:6px;margin-bottom:6px;
+}
+.badge.ok{background:#14532d;color:#86efac}
+.badge.danger{background:#3f1d1d;color:#fca5a5}
+.badge.warn{background:#78350f;color:#fcd34d}
+.disclaimer{
+  padding:12px 14px;border:1px solid var(--border);border-radius:10px;
+  background:#151c27;color:var(--muted);font-size:.88rem;margin-bottom:28px;
+}
+h2{
+  font-size:1.12rem;margin:32px 0 12px;padding-bottom:8px;
+  border-bottom:1px solid var(--border);font-weight:700;
+}
+h3{font-size:1rem;margin:20px 0 10px;font-weight:650}
+p,li{color:var(--text)}
+.muted{color:var(--muted)}
+.lead{font-size:.98rem;margin:0 0 16px}
+table{
+  width:100%;border-collapse:collapse;font-size:.9rem;margin:10px 0 16px;
+  background:var(--card);border-radius:10px;overflow:hidden;border:1px solid var(--border);
+}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--border);vertical-align:top}
+th{background:var(--table-head);color:var(--muted);font-weight:600;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.v-ok{color:#86efac;font-weight:700}
+.v-bad{color:#fca5a5;font-weight:700}
+.v-mid{color:#fcd34d;font-weight:700}
+.chart{
+  display:block;width:100%;max-width:100%;height:auto;border-radius:12px;
+  border:1px solid var(--border);margin:12px 0 8px;background:#111;
+}
+.cap{font-size:.8rem;color:var(--muted);margin:0 0 18px}
+.cmd{
+  border-radius:14px;padding:16px 16px 14px;border:1px solid var(--border);
+  background:var(--card);margin-bottom:14px;
+}
+.cmd.open{border-color:var(--ok-bd);background:linear-gradient(180deg,var(--ok-bg),var(--card))}
+.cmd.watch{border-color:var(--watch-bd);background:linear-gradient(180deg,var(--watch-bg),var(--card))}
+.cmd .head{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:10px}
+.cmd .name{font-size:1.05rem;font-weight:700;margin:0}
+.pill{
+  font-size:.72rem;font-weight:700;padding:3px 8px;border-radius:999px;letter-spacing:.02em;
+}
+.pill.open{background:#14532d;color:#86efac}
+.pill.watch{background:#78350f;color:#fcd34d}
+.pill.alt{background:#1e3a5f;color:#93c5fd}
+.pill.off{background:#3f1d1d;color:#fca5a5}
+.kv{width:100%;border:none;background:transparent;margin:0}
+.kv th,.kv td{border:none;border-bottom:1px dashed #2a3544;padding:8px 0;background:transparent}
+.kv th{width:5.5em;color:var(--muted);font-weight:600}
+.kv tr:last-child th,.kv tr:last-child td{border-bottom:none}
+.rules{
+  padding:14px 16px;border-radius:12px;border:1px solid var(--border);
+  background:var(--card);margin:10px 0;
+}
+.rules ul,.rules ol{margin:8px 0 0;padding-left:1.2em}
+.rules li{margin:6px 0}
+.filter{
+  padding:12px 14px;border-radius:10px;border:1px solid #5c2a2a;
+  background:#2a1518;color:#fca5a5;font-size:.92rem;margin:14px 0 0;
+}
+footer{margin-top:36px;padding-top:14px;border-top:1px solid var(--border);color:var(--muted);font-size:.8rem}
+.strong{font-weight:650;color:#fff}
+.review-note{font-size:.92rem;margin:8px 0 0;color:var(--muted)}
+</style>
+
+</head>
+<body>
+<div class="wrap">
+  <div class="topnav"><a href="index.html">← 复盘首页</a></div>
+
+  <header>
+    <h1>A股龙头战法 · 收盘复盘（情绪/资金/量能）</h1>
+    <p class="sub">交易日 <strong>2026-12-03</strong>（周四） · 目标交易日 <strong>2026-12-04</strong>（周五） · <span class="strong">修复转弱·昨主线IT/光通信撤出，跌停扩散</span></p>
+    <span class="badge warn">情绪：修复（转弱）</span>
+    <span class="badge danger">涨停 87 · 跌停 15</span>
+    <span class="badge warn">炸板率 23.7% · 晋级率 16.9% · 高度 6板</span>
+  </header>
+
+  <div class="disclaimer">
+    <strong>免责声明</strong>：本报告仅供参考学习，不构成投资建议，不代下单。市场有风险，行动与盈亏由你本人承担。
+  </div>
+
+  <h2>〇、昨日指令复盘（2026-12-02 → 今收盘）</h2>
+  <table>
+    <thead>
+      <tr><th>票</th><th>昨动作</th><th class="num">今收盘涨跌幅</th><th>判定</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>光迅科技</td><td>条件开多（高开＞3%不加）</td><td class="num">开 <strong>+4.92%</strong> 收 <strong>+6.76%</strong> 额 111.68，炸 1 未封</td><td class="v-ok">对</td></tr>
+      <tr><td>拓维信息</td><td>只观察，不加</td><td class="num">开 <strong>−2.28%</strong> 收 <strong>+0.59%</strong> 额 106.51，5 板断</td><td class="v-ok">对</td></tr>
+      <tr><td>华胜天成 / 长飞光纤</td><td>只观察，不追</td><td class="num">华胜开 <strong>−4.51%</strong> 收 <strong>−4.51%</strong> 额 106.85；长飞开 <strong>0%</strong> 收 <strong>+0.20%</strong> 额 47.22，均未封</td><td class="v-ok">对</td></tr>
+      <tr><td>证通 / 常山 / 天创 / 黑芝麻</td><td>不接力脏/小额高度</td><td class="num">证通收 <strong>−5.81%</strong>；天创炸 12 收 <strong>+7.11%</strong> 未封；黑芝麻收 <strong>+1.65%</strong> 未封；常山一字收 6 板额 64.44 炸 1</td><td class="v-mid">部分对</td></tr>
+      <tr><td>兴森 / 方正 / 华工 / 燧原 / 深南及光模块</td><td>不追</td><td class="num">全部未封（兴森 <strong>+1.91%</strong>、深南 <strong>−3.96%</strong>、新易盛 <strong>−3.53%</strong>、旭创 <strong>−2.12%</strong>）</td><td class="v-ok">对</td></tr>
+      <tr><td>九阳 / 冰山 / 真视通 / 克来等</td><td>不抄跌停余波</td><td class="num">九阳 <strong>−10.00%</strong>、真视通 <strong>−9.97%</strong>、克来 <strong>−9.98%</strong> 再砸跌停；冰山 <strong>+5.13%</strong> 未封</td><td class="v-ok">对</td></tr>
+    </tbody>
+  </table>
+  <p class="review-note">总结：光迅高开 +4.92% 按纪律不加为对，避开冲高不封；不追拓维/华胜/长飞、不抄跌停也全对（拓维断板，九阳/真视通/克来再砸跌停）。只错在把常山当成小额杂毛——它今天放量晋级成 64 亿 6 板，但一字开盘按纪律本来也追不上。<br>改进：高度票次日要按竞价和量能拆开看：小额高度若仍是一字，继续不接力；若平开～小高开＜3% 且额明显放大，可改成「只观察，守住/回封才极轻」，仍不追一字（未回测）。</p>
+
+  <h2>一、情绪阶段</h2>
+  <p class="lead"><strong>修复（转弱）</strong>。昨天的修复偏强没有走成启动，反而熄火：跌停官方池 0→15（乐咕跌停 16 / 真实 16 / ST 0，口径差 1），昨主线光迅炸板、拓维断板、华胜低开低走，涨停额 844→529 亿明显缩。还不是退潮：涨停 83→87 没塌，红盘 68.6%→63.4% 只是小回，炸板率 25.9%→23.7% 没有飙升，2 板从 6 只/23 亿增到 12 只/92 亿，高度被常山北明（6 板额 64.44 亿炸 1）单独撑着。定性为修复转弱：主线撤了、跌停在扩散，广度和家数还没崩，不能当启动追新题材，也不宜直接改口退潮去空仓等待的「冰点思维」，但明天必须先收手。</p>
+
+  <h2>二、情绪与量能表</h2>
+  <img class="chart" src="assets/emotion_20261203.png" alt="2026-12-03 情绪快照：涨停87、炸板27、跌停15；连板分布与行业额">
+  <p class="cap">情绪快照：涨停 / 炸板 / 跌停、连板分布、涨停行业额 Top10</p>
+  <table>
+    <thead>
+      <tr><th>指标</th><th class="num">今日</th><th class="num">昨日</th><th>变化</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>涨停（清洁）</td><td class="num">87（raw 88，剔北交所迪尔化工）</td><td class="num">83</td><td>+4</td></tr>
+      <tr><td>跌停（清洁）</td><td class="num">15（乐咕跌停 16 / 真实 16 / ST 0；官方池 15，口径差 1）</td><td class="num">0</td><td>跌停扩散</td></tr>
+      <tr><td>炸板</td><td class="num">27</td><td class="num">29</td><td>−2</td></tr>
+      <tr><td>炸板率</td><td class="num">23.7%（27/114）</td><td class="num">25.9%（29/112）</td><td>略降，未飙升</td></tr>
+      <tr><td>连板高度</td><td class="num">6板（常山北明额 64.44 亿，炸 1，09:25 首封、09:33 回封）</td><td class="num">6板（证通炸 6 额 27.29 亿）</td><td>高度还在，质量比昨脏板好，但是一只独苗</td></tr>
+      <tr><td>昨涨停晋级率</td><td class="num">14/83=16.9%</td><td class="num">12/64=18.8%</td><td>仍低</td></tr>
+      <tr><td>昨涨停炸板 / 改跌停</td><td class="num">炸 5（光迅、神州数码、东方海洋、恒为、天创）、跌停 1（大胜达）</td><td class="num">炸 2、跌停 0</td><td>昨涨停杀伤加大</td></tr>
+      <tr><td>红盘占比</td><td class="num">63.36%（上涨 3412 / 下跌 1808 / 平盘 165，合计 5385）</td><td class="num">68.63%</td><td>广度小回</td></tr>
+      <tr><td>两市成交额</td><td class="num">约 16283 亿（新浪上证 7287.20 + 深成 8995.50）</td><td class="num">约 18183 亿</td><td>缩量约 1900 亿</td></tr>
+      <tr><td>指数</td><td class="num">上证 −0.10%，创业 −0.80%，科创50 −1.04%，中证1000 +0.54%，沪深300 −0.40%</td><td class="num">小盘偏强</td><td>权重/科创弱于中小盘</td></tr>
+    </tbody>
+  </table>
+  <p class="muted">涨停池额约 529.1 亿，炸板池约 406.3 亿，跌停池约 215.9 亿；涨停额不再明显压过炸板额。乐咕活跃度 64.46%（已更新至 2026-12-03 15:00）。东财指数接口 502，成交额与涨跌幅改用新浪。</p>
+
+  <h2>三、资金与主线</h2>
+  <p>昨天的 <strong>IT/软件 + 光通信</strong> 今天撤了：光迅开 +4.92% 冲到 +6.76% 炸 1 未封（额 111.68 亿），拓维断板只收 +0.59%，华胜 −4.51%，长飞几乎平盘，神州数码开 +7.26% 炸 5。涨停额上看 IT 服务仍最高（约 91.7 亿），但 64.4 亿是常山一只空间龙贡献的，不是中军批量。</p>
+  <p>今天数量上的钱转到 <strong>化工</strong>（化学制品 + 化学原料 + 农化共 32 家、额约 129 亿），但是散首板簇，没有 2 板中军。</p>
+  <ul>
+    <li><strong>空间龙</strong>：000158 常山北明，6 板、额 64.44 亿、炸 1，09:25 首封、09:33 回封，比昨天小额一字质变，是今天唯一的高度。不当杂毛，但已经 6 板，明天大概率一字或高开，不接力。</li>
+    <li><strong>没有趋势龙</strong>：昨 4 板光迅今天炸了，红太阳 3 板额仅 8.39 亿，不够格。</li>
+    <li><strong>2 板质量一般</strong>：12 只、额约 91.9 亿。深圳华强额 33.15 亿但炸 2、14:05 才回封；荣联科技额 12.69 亿炸 0、早盘封，是相对干净的 IT 小中军；其余多是小额或午后封。</li>
+    <li><strong>化工中军首板</strong>：002407 多氟多额 27.94 亿炸 0、10:24 封，是化工簇里最干净的中军；600722 金牛化工额 16.10 亿炸 0、09:56 封。百合花额 10.24 亿却炸 3、14:04 才回封，不追。</li>
+    <li><strong>科创首板，不追尾盘</strong>：688146 中船特气额 42.73 亿炸 0、10:19 封，是今天最大干净首板，但是科创 20cm，次日波动大；688027 国盾量子额 25.13 亿炸 0，但 14:17 才封，不追尾盘。</li>
+    <li><strong>高度杂毛 / 小额，不当主仓</strong>：红太阳 3 板额 8.39；嘉环科技 2 板额仅 0.76；直真科技、先锋电子 2 板都炸 3。</li>
+    <li><strong>跌停余波杀伤大</strong>：中京电子跌停额 42.52 亿，九阳跌停额 39.50 亿，加上真视通、克来、盛剑、襄阳轴承，都是前期龙头再砸，不是新主线，更不能抄。</li>
+    <li><strong>算力老中军</strong>：深南 −3.96%、生益 −1.48%、沪电 −1.61%、华创 −3.07%，光模块新易盛 −3.53%、旭创 −2.12%，没有回流封板。</li>
+  </ul>
+  <p>结论：昨主线已撤，化工只是散首板在接力，高度只剩常山一只。明天默认空仓，不追高、不接力 6 板、不把化工首板当成新主线去开仓。</p>
+
+  <h2>四、明日可执行指令（2026-12-04 周五）</h2>
+
+  <div class="cmd watch">
+    <div class="head">
+      <p class="name">指令1｜全市场</p>
+      <span class="pill off">默认空仓</span>
+    </div>
+    <table class="kv">
+      <tr><th>代码+名称</th><td>全市场（短线龙头专项）</td></tr>
+      <tr><th>动作</th><td><strong>默认空仓</strong></td></tr>
+      <tr><th>进场</th><td>无。即使常山一字、化工中军平开，也不在开盘第一枪开仓。</td></tr>
+      <tr><th>止损</th><td>不适用（默认空仓）。</td></tr>
+      <tr><th>目标</th><td>先看跌停是否收敛、IT/化工有没有干净 2 板中军成形。</td></tr>
+      <tr><th>仓位</th><td>专项总仓 <strong>0%</strong>（未回测）。</td></tr>
+      <tr><th>原因</th><td>修复转弱：跌停扩散、昨主线撤出、涨停额明显缩，新题材还是散首板，盈亏比不够。</td></tr>
+      <tr><th>作废</th><td>不适用（默认空仓）。若周五竞价出现主线中军平开～小高开且大额回封，也只在盘中再评估，不预支开仓（未回测）。</td></tr>
+    </table>
+  </div>
+
+  <div class="cmd watch">
+    <div class="head">
+      <p class="name">指令2｜常山北明</p>
+      <span class="pill watch">只观察，不接力</span>
+    </div>
+    <table class="kv">
+      <tr><th>代码+名称</th><td>000158 常山北明</td></tr>
+      <tr><th>动作</th><td><strong>只观察，不加 / 不接力</strong></td></tr>
+      <tr><th>进场</th><td>无。已是 6 板、额 64 亿的空间龙，明天大概率一字或高开，不接力、不追高。即使平开也不做第一枪。</td></tr>
+      <tr><th>仓位</th><td><strong>0%</strong></td></tr>
+      <tr><th>原因</th><td>质量是今天最好的高度，但修复转弱日不接力 6 板。</td></tr>
+      <tr><th>作废</th><td>不适用（默认不加）。</td></tr>
+    </table>
+  </div>
+
+  <div class="cmd watch">
+    <div class="head">
+      <p class="name">指令3｜多氟多 / 中船特气</p>
+      <span class="pill watch">只观察，不追</span>
+    </div>
+    <table class="kv">
+      <tr><th>代码+名称</th><td>002407 多氟多；688146 中船特气</td></tr>
+      <tr><th>动作</th><td><strong>只观察，不加 / 不追高开和一字</strong></td></tr>
+      <tr><th>进场</th><td>无。都是今天的大额干净首板，不追次日高开；中船特气是科创 20cm，更不追。</td></tr>
+      <tr><th>仓位</th><td><strong>0%</strong></td></tr>
+      <tr><th>原因</th><td>化工/气体只是散首板簇，还没有 2 板中军，修复转弱日不预支开仓。</td></tr>
+      <tr><th>作废</th><td>不适用（默认不追）。</td></tr>
+    </table>
+  </div>
+
+  <div class="cmd">
+    <div class="head">
+      <p class="name">指令4｜脏/小额高度与午后板</p>
+      <span class="pill off">不追</span>
+    </div>
+    <table class="kv">
+      <tr><th>代码+名称</th><td>000062 深圳华强；000525 红太阳；688027 国盾量子；003040 楚天龙；003007 直真科技；603823 百合花 等</td></tr>
+      <tr><th>动作</th><td><strong>不加 / 不追</strong></td></tr>
+      <tr><th>进场</th><td>无。不追深圳华强这类炸 2 午后回封的 2 板，不追红太阳小额 3 板，不追国盾/楚天龙尾盘或午后首板，不追百合花脏板。</td></tr>
+      <tr><th>仓位</th><td><strong>0%</strong></td></tr>
+      <tr><th>原因</th><td>封板质量不够，或高度不够、或尾盘才封。</td></tr>
+      <tr><th>作废</th><td>不适用（默认不追）。</td></tr>
+    </table>
+  </div>
+
+  <div class="cmd">
+    <div class="head">
+      <p class="name">指令5｜昨主线断板与未封中军</p>
+      <span class="pill off">不回流</span>
+    </div>
+    <table class="kv">
+      <tr><th>代码+名称</th><td>002281 光迅科技；002261 拓维信息；600410 华胜天成；601869 长飞光纤；000034 神州数码；以及深南 / 新易盛 / 旭创 / 天孚 等</td></tr>
+      <tr><th>动作</th><td><strong>不加 / 不抄断板、不回流</strong></td></tr>
+      <tr><th>进场</th><td>无。不抄光迅、拓维、神州数码的炸板或断板反抽，不追算力老中军回流。</td></tr>
+      <tr><th>仓位</th><td><strong>0%</strong></td></tr>
+      <tr><th>原因</th><td>昨主线今天已经撤，低开反抽不是新的启动信号。</td></tr>
+      <tr><th>作废</th><td>不适用（默认不加）。</td></tr>
+    </table>
+  </div>
+
+  <div class="cmd">
+    <div class="head">
+      <p class="name">指令6｜跌停与余波</p>
+      <span class="pill off">不抄</span>
+    </div>
+    <table class="kv">
+      <tr><th>代码+名称</th><td>002242 九阳股份；002579 中京电子；002771 真视通；603960 克来机电；603324 盛剑科技；000678 襄阳轴承；002708 光洋股份 等</td></tr>
+      <tr><th>动作</th><td><strong>不加 / 不抄跌停和低开反抽</strong></td></tr>
+      <tr><th>仓位</th><td><strong>0%</strong></td></tr>
+      <tr><th>原因</th><td>跌停在扩散，而且多是前期龙头再砸，抄了容易变成接力下跌。</td></tr>
+      <tr><th>作废</th><td>不适用（默认不抄）。</td></tr>
+    </table>
+  </div>
+
+  <div class="rules">
+    <strong>若你已持有短线票</strong>
+    <ul>
+      <li>昨天按「光迅高开＞3%不加」执行、未开仓者：周五继续默认空仓。</li>
+      <li>若违纪已持有光迅：今天已炸板未回封，按原止损应离场，不补、不换成常山或化工首板。</li>
+    </ul>
+  </div>
+
+  <h2>五、总原则</h2>
+  <div class="rules">
+    <ul>
+      <li>短线龙头专项总仓 <strong>0%</strong>（未回测）。周五先看跌停是否收敛、有没有干净 2 板中军，不预支开仓。</li>
+      <li><strong>禁追高、禁追一字、禁抄跌停</strong>。常山 6 板、化工大额首板、科创 20cm、午后回封，一律不追。</li>
+      <li>个股短线与 IM / Aster 分账户分风险，不混仓、不代下单。</li>
+    </ul>
+  </div>
+
+  <footer>
+    数据源：akshare 东财涨停/炸板/跌停池、乐咕活跃度、新浪行情 · 账号 Pages：nandawys/stock-leader · 仅供参考，不代下单
+  </footer>
+</div>
+</body>
+</html>
