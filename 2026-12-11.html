@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026-12-11 · 修复分歧·大消费逆势延续、指数低开收跌｜A股龙头情绪资金复盘</title>
+<meta name="description" content="2026-12-11 收盘复盘（情绪/资金/量能）：修复分歧、涨停57、跌停6、晋级率25.4%、炸板率20.8%、红盘52.3%；周一指令：默认不开新仓（专项总仓0%），西安饮食、峨眉山A一字高度只观察不接力，桂林旅游等消费2板只观察，会稽山等断板不抄，东信和平、华新精科非主线3板不接力">
+<style>
+:root{
+  --bg:#0f1419;--card:#1a2332;--border:#2a3544;--text:#e7ecf3;--muted:#8b9bb4;
+  --accent:#3b82f6;--ok:#22c55e;--ok-bg:#12261c;--ok-bd:#1e4d36;
+  --watch:#f59e0b;--watch-bg:#2a2110;--watch-bd:#5c4518;
+  --danger:#ef4444;--table-head:#151c27;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  background:var(--bg);color:var(--text);line-height:1.65;font-size:15.5px;
+}
+.wrap{max-width:820px;margin:0 auto;padding:24px 16px 56px}
+a{color:var(--accent)}
+.topnav{margin-bottom:18px;font-size:.9rem}
+.topnav a{text-decoration:none}
+header h1{font-size:1.45rem;margin:0 0 6px;font-weight:700}
+header .sub{color:var(--muted);margin:0 0 14px;font-size:.92rem}
+.badge{
+  display:inline-block;padding:3px 10px;border-radius:999px;font-size:.78rem;font-weight:650;
+  background:#1e3a5f;color:#93c5fd;margin-right:6px;margin-bottom:6px;
+}
+.badge.ok{background:#14532d;color:#86efac}
+.badge.danger{background:#3f1d1d;color:#fca5a5}
+.badge.warn{background:#78350f;color:#fcd34d}
+.disclaimer{
+  padding:12px 14px;border:1px solid var(--border);border-radius:10px;
+  background:#151c27;color:var(--muted);font-size:.88rem;margin-bottom:28px;
+}
+h2{
+  font-size:1.12rem;margin:32px 0 12px;padding-bottom:8px;
+  border-bottom:1px solid var(--border);font-weight:700;
+}
+h3{font-size:1rem;margin:20px 0 10px;font-weight:650}
+p,li{color:var(--text)}
+.muted{color:var(--muted)}
+.lead{font-size:.98rem;margin:0 0 16px}
+table{
+  width:100%;border-collapse:collapse;font-size:.9rem;margin:10px 0 16px;
+  background:var(--card);border-radius:10px;overflow:hidden;border:1px solid var(--border);
+}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--border);vertical-align:top}
+th{background:var(--table-head);color:var(--muted);font-weight:600;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.v-ok{color:#86efac;font-weight:700}
+.v-bad{color:#fca5a5;font-weight:700}
+.v-mid{color:#fcd34d;font-weight:700}
+.chart{
+  display:block;width:100%;max-width:100%;height:auto;border-radius:12px;
+  border:1px solid var(--border);margin:12px 0 8px;background:#111;
+}
+.cap{font-size:.8rem;color:var(--muted);margin:0 0 18px}
+.cmd{
+  border-radius:14px;padding:16px 16px 14px;border:1px solid var(--border);
+  background:var(--card);margin-bottom:14px;
+}
+.cmd.open{border-color:var(--ok-bd);background:linear-gradient(180deg,var(--ok-bg),var(--card))}
+.cmd.watch{border-color:var(--watch-bd);background:linear-gradient(180deg,var(--watch-bg),var(--card))}
+.cmd .head{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:10px}
+.cmd .name{font-size:1.05rem;font-weight:700;margin:0}
+.pill{
+  font-size:.72rem;font-weight:700;padding:3px 8px;border-radius:999px;letter-spacing:.02em;
+}
+.pill.open{background:#14532d;color:#86efac}
+.pill.watch{background:#78350f;color:#fcd34d}
+.pill.alt{background:#1e3a5f;color:#93c5fd}
+.pill.off{background:#3f1d1d;color:#fca5a5}
+.kv{width:100%;border:none;background:transparent;margin:0}
+.kv th,.kv td{border:none;border-bottom:1px dashed #2a3544;padding:8px 0;background:transparent}
+.kv th{width:5.5em;color:var(--muted);font-weight:600}
+.kv tr:last-child th,.kv tr:last-child td{border-bottom:none}
+.rules{
+  padding:14px 16px;border-radius:12px;border:1px solid var(--border);
+  background:var(--card);margin:10px 0;
+}
+.rules ul,.rules ol{margin:8px 0 0;padding-left:1.2em}
+.rules li{margin:6px 0}
+.filter{
+  padding:12px 14px;border-radius:10px;border:1px solid #5c2a2a;
+  background:#2a1518;color:#fca5a5;font-size:.92rem;margin:14px 0 0;
+}
+footer{margin-top:36px;padding-top:14px;border-top:1px solid var(--border);color:var(--muted);font-size:.8rem}
+.strong{font-weight:650;color:#fff}
+.review-note{font-size:.92rem;margin:8px 0 0;color:var(--muted)}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topnav"><a href="index.html">← 复盘首页</a></div>
+
+  <header>
+    <h1>A股龙头战法 · 收盘复盘（情绪/资金/量能）</h1>
+    <p class="sub">交易日 <strong>2026-12-11</strong>（周五） · 目标交易日 <strong>2026-12-14</strong>（周一） · <span class="strong">修复分歧，指数低开收跌、广度回落，但封板变好、大消费连续第二天领涨</span></p>
+    <span class="badge">情绪：修复（分歧）</span>
+    <span class="badge ok">涨停 57 · 跌停 6</span>
+    <span class="badge warn">炸板率 20.8% · 晋级率 25.4% · 高度 5板</span>
+  </header>
+
+  <div class="disclaimer">
+    <strong>免责声明</strong>：本报告仅供参考学习，不构成投资建议，不代下单。市场有风险，行动与盈亏由你本人承担。
+  </div>
+
+  <h2>〇、昨日指令复盘（2026-12-10 → 今收盘）</h2>
+  <table>
+    <thead>
+      <tr><th>票</th><th>昨动作</th><th class="num">今收盘涨跌幅</th><th>判定</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>全市场</td><td>默认不开新仓（专项总仓 0%）</td><td class="num">红盘 84.63%→52.30%，指数低开收跌，跌停 1→6；消费高度一字买不到</td><td class="v-ok">对</td></tr>
+      <tr><td>000721 西安饮食、601579 会稽山</td><td>只观察，不接力 4 板</td><td class="num">西安饮食一字 5 板 <strong>+9.99%</strong>（买不到）；会稽山开 +0.61% 收 <strong>−5.46%</strong>，断板</td><td class="v-ok">对</td></tr>
+      <tr><td>000888 峨眉山A、600749 西藏旅游等消费文旅</td><td>只观察，不追高开</td><td class="num">峨眉山一字 3 板 <strong>+9.99%</strong>；西藏旅游开 +9.22% 炸板收 <strong>+5.50%</strong>；桂林旅游开 +7.51% 2 板 <strong>+10.01%</strong>（炸 5）；华天酒店 <strong>−1.25%</strong></td><td class="v-mid">部分对</td></tr>
+      <tr><td>量子残存（002268 电科网安等）</td><td>不回流</td><td class="num">电科网安 <strong>+5.04%</strong>、长城 <strong>−1.05%</strong>、神州 <strong>−4.54%</strong>、大唐 <strong>−4.59%</strong>；东信和平 3 板 <strong>+10.00%</strong></td><td class="v-mid">部分对</td></tr>
+      <tr><td>603893 瑞芯微与机器人残存、尾盘脏首板</td><td>不抄、不追</td><td class="num">瑞芯微 <strong>−2.44%</strong>，宁波东力 +0.78%、北特 +3.21%、襄阳 +1.95%；荣联 +1.50%、天娱 −0.98%、中京 <strong>−7.67%</strong>；新坐标 +3.95% 炸板</td><td class="v-ok">对</td></tr>
+    </tbody>
+  </table>
+  <p class="review-note">空仓、不接力 4 板、不抄机器人都对；作废条件里的「红盘七成以上」没满足（52.3%），空仓没问题。漏的是消费文旅里桂林旅游高开后仍封住 2 板，但开 +7.51%、盘中炸 5 次，按「不追高开」本就不接。改进：①高度票分两种写：一字/缩量高度只记信号，可换手的同题材 2 板单独写「能否换手晋级」（未回测）。②残存题材里单只逆势晋级（东信和平 3 板）单独列，不代表题材回流（未回测）。</p>
+
+  <h2>一、情绪阶段</h2>
+  <p class="lead"><span class="strong">修复（分歧）</span>。指数低开收跌（上证 −0.65%、科创50 −2.82%），红盘 84.63%→52.30%，跌停 1→6。但短线没有退：涨停 59→57，炸板率 32.2%→20.8%，晋级 24.5%→25.4%，高度 4→5 板。高度只有西安饮食一只一字，4 板空档，3 进 4 全部失败（0/4），接力面没变宽，所以不算启动。</p>
+
+  <h2>二、情绪与量能表</h2>
+  <img class="chart" src="assets/emotion_20261211.png" alt="2026-12-11 情绪快照：涨停57、炸板15、跌停6；连板高度5板、4板空档；涨停行业额以IT服务、一般零售、软件开发、旅游及景等为主">
+  <p class="cap">情绪快照：涨停 / 炸板 / 跌停、连板分布、涨停行业额 Top10</p>
+
+  <table>
+    <thead>
+      <tr><th>指标</th><th>今日</th><th>昨日（12-10）</th><th>变化</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>涨停（清洁）</td><td>57（raw 57，无 ST/北交所剔除；乐咕涨停 61 / 真实 57 / ST 4）</td><td>59</td><td>−2</td></tr>
+      <tr><td>跌停（清洁）</td><td>6（东财跌停池；乐咕跌停 12 / 真实 5 / ST 6）</td><td>1</td><td>增加</td></tr>
+      <tr><td>炸板</td><td>15</td><td>28</td><td>减少</td></tr>
+      <tr><td>炸板率</td><td>20.8%（15/72）</td><td>32.2%（28/87）</td><td>明显回落</td></tr>
+      <tr><td>连板高度</td><td>5板（西安饮食 8 天 6 板，一字，额 1.37 亿，封单约 3.72 亿）</td><td>4板（西安饮食、会稽山）</td><td>+1，4 板空档</td></tr>
+      <tr><td>昨涨停晋级率</td><td>15/59=25.4%</td><td>13/53=24.5%</td><td>基本持平</td></tr>
+      <tr><td>昨涨停炸板 / 改跌停</td><td>炸 3（华东重机、银宝山新、西藏旅游）、跌停 0</td><td>炸 4、跌停 1</td><td>昨涨停今日平均 +2.19%、翻红 61%</td></tr>
+      <tr><td>红盘占比</td><td>52.30%（上涨 2817 / 下跌 2403 / 平盘 166，合计 5386；乐咕 54.35%）</td><td>84.63%</td><td>回到涨跌接近</td></tr>
+      <tr><td>两市成交额</td><td>约 17142 亿（新浪上证 8518.78 + 深成 8623.35）</td><td>约 16673 亿</td><td>放量约 469 亿</td></tr>
+      <tr><td>指数</td><td>上证 −0.65%（开 −0.99%），深成 −1.03%（开 −2.07%），创业 −0.96%，中证1000 −0.84%，沪深300 −0.68%，科创50 −2.82%</td><td>普涨</td><td>低开、午后回升，仍收跌</td></tr>
+    </tbody>
+  </table>
+  <p class="muted">涨停池额约 316.1 亿，炸板池约 128.4 亿（华东重机 49.32 亿、光洋股份 26.62 亿），跌停池约 181.7 亿（拓维信息 72.72 亿、四川长虹 52.55 亿、东方海洋 44.68 亿等大额跌停）。连板分布：1 板 42、2 板 11、3 板 3、4 板 0、5 板 1；2 板及以上 15 只合计额约 87.9 亿。东财指数接口 502，成交额与涨跌幅改用新浪。</p>
+
+  <h2>三、资金与主线</h2>
+  <p><span class="strong">主线仍是大消费，连续第二天：旅游酒店领头，零售、小家电、乳业、食品跟上。</span> 公开收评（新浪、上证报、同花顺、每经）都写大消费逆势走强：小家电涨 4.00%、旅游及酒店涨 2.76%、乳业涨 2.72%、零售涨 2.13%。东财行业口径消费相关涨停约 16 只、合计额约 101 亿。科技跌：半导体跌 2.30%、存储芯片跌 2.49%，科创50 −2.82%；跌停里拓维信息、四川长虹都是大额。消费内部已分化：会稽山断板 −5.46%，西藏旅游炸板 +5.50%，古越龙山 −3.09%。</p>
+  <ul>
+    <li><span class="strong">空间龙</span>：000721 西安饮食，5 板（8 天 6 板）、一字、额 1.37 亿、炸 0、封单约 3.72 亿。最强但缩量一字，买不到。</li>
+    <li><span class="strong">题材跟进</span>：000888 峨眉山A，3 板一字、额 2.53 亿；000978 桂林旅游，2 板、额 9.46 亿、炸 5、13:41 回封；曲江文旅首板 14:25 封。</li>
+    <li><span class="strong">中军辨识</span>：今天没有干净的大额连板中军。额较大的连板是 002017 东信和平 3 板（量子残存，额 13.39 亿，09:55 回封）、000530 冰山冷热 2 板（额 13.82 亿，09:37 封）、600797 浙大网新 2 板（额 11.34 亿，09:49 封），都不在消费主线里。大额首板多在午后：每日互动 13:14、长虹美菱 13:20、好当家 13:44。</li>
+    <li><span class="strong">辅线</span>：零售（南宁百货 2 板，中百集团、国芳集团首板）、电力（4 只首板，额小）、农业食品（金健米业、一鸣食品、百洋股份）。</li>
+    <li><span class="strong">高度杂毛，不当主仓</span>：603370 华新精科 3 板（额 3.19 亿，炸 2）、000521 长虹美菱（6 天 5 板，午后首板）、红太阳（9 天 5 板）、好当家（22 天 11 板）这类反复板。</li>
+  </ul>
+  <p>结论：指数跌、广度回落、跌停增加，但封板质量变好、主线消费延续。高度靠一字撑着，没有可换手的大额中军，周一继续默认不开新仓；消费只看能否出现早盘干净的换手连板，不追一字和 5 板。</p>
+
+  <h2>四、明日可执行指令（2026-12-14 周一）</h2>
+
+  <div class="cmd">
+    <div class="head">
+      <h3 class="name">指令1｜全市场</h3>
+      <span class="pill off">默认不开新仓</span>
+    </div>
+    <table class="kv">
+      <tr><th>代码+名称</th><td>全市场（短线龙头专项）</td></tr>
+      <tr><th>动作</th><td><strong>默认不开新仓</strong></td></tr>
+      <tr><th>进场</th><td>无。跨周末不追 5 板、不排一字、不接午后首板。</td></tr>
+      <tr><th>止损</th><td>不适用（默认不开仓）。</td></tr>
+      <tr><th>目标</th><td>看消费能否出现早盘干净的换手连板中军、红盘能否回到六成以上、跌停能否回到 3 只以内。</td></tr>
+      <tr><th>仓位</th><td>专项总仓 <strong>0%</strong>（未回测）。</td></tr>
+      <tr><th>原因</th><td>指数收跌、红盘 52%、跌停 6 只且含大额跌停；高度靠一字，4 板空档，3 进 4 全败；跨周末有消息风险。</td></tr>
+      <tr><th>作废</th><td>若周一消费主线早盘批量换手干净晋级（至少 2 只 2 板以上非一字晋级）、红盘回到七成以上、炸板率维持 25% 以下、跌停不扩散，再评估是否给一个 ≤5% 条件试错（未回测）。</td></tr>
+    </table>
+  </div>
+
+  <div class="cmd">
+    <div class="head">
+      <h3 class="name">指令2｜西安饮食、峨眉山A</h3>
+      <span class="pill off">只观察，不接力一字高度</span>
+    </div>
+    <table class="kv">
+      <tr><th>代码+名称</th><td>000721 西安饮食（5 板）；000888 峨眉山A（3 板）</td></tr>
+      <tr><th>动作</th><td><strong>只观察，不接力、不排一字</strong></td></tr>
+      <tr><th>进场</th><td>无。两只今天都是一字，周一若继续一字或高开不排队；若开板放量，只看能否早盘回封，作为消费是否延续的信号。</td></tr>
+      <tr><th>仓位</th><td><strong>0%</strong></td></tr>
+      <tr><th>原因</th><td>缩量一字买不到；一旦开板就是高位分歧，炸板不回封就是大面。</td></tr>
+      <tr><th>作废</th><td>不适用（默认不加）。</td></tr>
+    </table>
+  </div>
+
+  <div class="cmd">
+    <div class="head">
+      <h3 class="name">指令3｜桂林旅游等消费文旅 2 板与首板簇</h3>
+      <span class="pill watch">只观察，不追高开</span>
+    </div>
+    <table class="kv">
+      <tr><th>代码+名称</th><td>000978 桂林旅游（2 板）；600712 南宁百货（2 板）；605179 一鸣食品（2 板）；600706 曲江文旅；000759 中百集团；601086 国芳集团；600749 西藏旅游 等</td></tr>
+      <tr><th>动作</th><td><strong>只观察，不追高开</strong></td></tr>
+      <tr><th>进场</th><td>无。桂林旅游今天炸 5 次、13:41 才回封，封单约 0.21 亿。周一高开不追；若竞价平开或小幅低开、开盘后旅游酒店和零售集体走强并早盘回封，只记为消费延续的观察信号，仍不加。</td></tr>
+      <tr><th>仓位</th><td><strong>0%</strong></td></tr>
+      <tr><th>原因</th><td>封板不干净、额不大，跟风为主，没有大额中军带队。</td></tr>
+      <tr><th>作废</th><td>不适用（默认不加）。</td></tr>
+    </table>
+  </div>
+
+  <div class="cmd">
+    <div class="head">
+      <h3 class="name">指令4｜会稽山、西藏旅游等消费断板分化票</h3>
+      <span class="pill off">不抄</span>
+    </div>
+    <table class="kv">
+      <tr><th>代码+名称</th><td>601579 会稽山；600749 西藏旅游；600059 古越龙山；000428 华天酒店</td></tr>
+      <tr><th>动作</th><td><strong>不加 / 不抄断板</strong></td></tr>
+      <tr><th>进场</th><td>无。会稽山开 +0.61% 收 −5.46%，西藏旅游开 +9.22% 炸板收 +5.50%，古越龙山 −3.09%。</td></tr>
+      <tr><th>仓位</th><td><strong>0%</strong></td></tr>
+      <tr><th>原因</th><td>消费内部已分化，断板票次日容易继续兑现。</td></tr>
+      <tr><th>作废</th><td>不适用（默认不加）。</td></tr>
+    </table>
+  </div>
+
+  <div class="cmd">
+    <div class="head">
+      <h3 class="name">指令5｜东信和平、华新精科等非主线 3 板</h3>
+      <span class="pill off">不接力</span>
+    </div>
+    <table class="kv">
+      <tr><th>代码+名称</th><td>002017 东信和平（量子，3 板）；603370 华新精科（机器人，3 板）</td></tr>
+      <tr><th>动作</th><td><strong>不加 / 不接力</strong></td></tr>
+      <tr><th>进场</th><td>无。东信和平 3 板额 13.39 亿、炸 1、09:55 回封；华新精科 3 板额 3.19 亿、炸 2、开盘一字。</td></tr>
+      <tr><th>仓位</th><td><strong>0%</strong></td></tr>
+      <tr><th>原因</th><td>单只逆势晋级，所在题材不是今天主线；量子、机器人残存资金没有整体回流。</td></tr>
+      <tr><th>作废</th><td>不适用（默认不加）。</td></tr>
+    </table>
+  </div>
+
+  <div class="cmd">
+    <div class="head">
+      <h3 class="name">指令6｜科技大额跌停与午后大额首板</h3>
+      <span class="pill off">不抄、不追</span>
+    </div>
+    <table class="kv">
+      <tr><th>代码+名称</th><td>002261 拓维信息、600839 四川长虹、002086 东方海洋（跌停）；300766 每日互动、000521 长虹美菱、600467 好当家（午后首板）；603893 瑞芯微</td></tr>
+      <tr><th>动作</th><td><strong>不加 / 不抄跌停、不追午后板</strong></td></tr>
+      <tr><th>进场</th><td>无。拓维 −10.00%（72.72 亿）、四川长虹 −9.94%（52.55 亿）；每日互动 13:14 封、长虹美菱 13:20 封、好当家 13:44 封；瑞芯微 −2.44%。</td></tr>
+      <tr><th>仓位</th><td><strong>0%</strong></td></tr>
+      <tr><th>原因</th><td>科技在跌，大额跌停说明资金在撤；午后封的首板次日容易低开。</td></tr>
+      <tr><th>作废</th><td>不适用（默认不加）。</td></tr>
+    </table>
+  </div>
+
+  <div class="rules">
+    <h3>若你已持有短线票</h3>
+    <ul>
+      <li>周五按「默认不开新仓」执行、未开仓者：周一继续默认不开新仓。</li>
+      <li>若违纪已持有消费高度：不加仓；周一竞价弱、开板后不回封，按原止损离场。</li>
+      <li>若已持有量子、机器人或科技残存票：不加仓、不补；继续走弱按原止损离场。</li>
+    </ul>
+  </div>
+
+  <h2>五、总原则</h2>
+  <div class="rules">
+    <ul>
+      <li>短线龙头专项总仓 <strong>0%</strong>（未回测），周一不开新仓。</li>
+      <li><strong>禁追高、禁追一字、禁抄跌停</strong>。西安饮食、峨眉山A 一字高度，桂林旅游等炸板回封的 2 板，拓维信息等大额跌停，一律不碰。</li>
+      <li>个股短线与 IM / Aster 分账户分风险，不混仓、不代下单。</li>
+    </ul>
+  </div>
+
+  <footer>
+    数据截至 2026-12-11 15:00（北京时间）收盘 · 数据源：akshare 东财涨停系列 / 乐咕活跃度 / 东财涨跌分布 / 新浪行情 · 题材归类参考公开收评 · 仅供参考，不代下单
+  </footer>
+</div>
+</body>
+</html>
